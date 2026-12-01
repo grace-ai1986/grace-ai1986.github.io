@@ -1,16 +1,17 @@
 {
   "prototype": "current-working-prototype",
-  "phase1Version": "phase1-v1.14",
-  "internalVersion": "internal-v2.73",
+  "phase1Version": "phase1-v1.15",
+  "internalVersion": "internal-v2.74",
   "sourceBaseCommit": "d27dac64ba96a153600c2d9cee3dd9eee81a7c12",
-  "staticSha256": "57736114a6c789f0f4506ad672a884cedb74228ad53bd0afdda59761d3ff9f8f",
-  "publishedAt": "2026-11-30T23:15:28+08:00",
+  "staticSha256": "89f064d43ed6ee15887717c73014440c72dfaf24c277e32a5d63c9649888cb04",
+  "publishedAt": "2026-12-01T11:48:56+08:00",
   "capturedPages": 147,
   "staticFiles": 2027,
   "links": {
     "full": "https://grace-ai1986.github.io/",
     "phase1": "https://grace-ai1986.github.io/?phase=1",
     "mobile": "https://grace-ai1986.github.io/?prototype=mobile",
-    "carrier": "https://grace-ai1986.github.io/?prototype=carrier"
+    "carrier": "https://grace-ai1986.github.io/?prototype=carrier",
+    "login": "https://grace-ai1986.github.io/?phase=1#password=login"
   }
 }
