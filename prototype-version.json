@@ -1,10 +1,10 @@
 {
   "prototype": "current-working-prototype",
-  "phase1Version": "phase1-v1.17",
-  "internalVersion": "internal-v2.77",
+  "phase1Version": "phase1-v1.18",
+  "internalVersion": "internal-v2.78",
   "sourceBaseCommit": "d27dac64ba96a153600c2d9cee3dd9eee81a7c12",
-  "staticSha256": "1d0f3262742f9be18c47890d06d4e1e498f1736c1f15fd75e2f24ebd60f5ce84",
-  "publishedAt": "2026-12-01T16:31:47+08:00",
+  "staticSha256": "831f26844b391602c68dae6ae57ba89c9faf8fb1cb53f7d7e883574f8d876d5e",
+  "publishedAt": "2026-12-01T17:26:15+08:00",
   "capturedPages": 147,
   "staticFiles": 2027,
   "links": {
