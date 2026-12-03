@@ -1,12 +1,12 @@
 {
   "prototype": "current-working-prototype",
-  "phase1Version": "phase1-v1.27",
-  "internalVersion": "internal-v2.87",
+  "phase1Version": "phase1-v1.28",
+  "internalVersion": "internal-v2.88",
   "sourceBaseCommit": "d27dac64ba96a153600c2d9cee3dd9eee81a7c12",
-  "staticSha256": "b364a164960aaac4c695883bf72bd23eed4cea1ab21f9aaf725847b58a86fe34",
-  "publishedAt": "2026-12-03T14:26:03+08:00",
+  "staticSha256": "65ba23a4cc33f151acfb6c7035189c87c09ca4dd27af35385fff36a79cbcf522",
+  "publishedAt": "2026-12-03T23:00:19+08:00",
   "capturedPages": 147,
-  "staticFiles": 2028,
+  "staticFiles": 2029,
   "links": {
     "full": "https://grace-ai1986.github.io/",
     "phase1": "https://grace-ai1986.github.io/?phase=1",
